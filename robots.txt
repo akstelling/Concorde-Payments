@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /Concorde-Payments/inside
+Allow: /
+Disallow: /Concorde-Payments/inside/
+Sitemap: https://akstelling.github.io/Concorde-Payments/sitemap.xml

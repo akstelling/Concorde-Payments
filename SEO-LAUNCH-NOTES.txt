@@ -1,0 +1,11 @@
+Upload these extracted contents to the existing repository root and commit. assets/logo.png is intentionally omitted so your existing logo remains unchanged.
+
+Search setup:
+1. Register the URL-prefix property https://akstelling.github.io/Concorde-Payments/ in Google Search Console. Complete verification, then submit sitemap.xml.
+2. Register the site with Bing Webmaster Tools and submit the sitemap.
+3. On GitHub project Pages, the project-level robots.txt is not the host-root crawler policy; page-level noindex protects indexing preferences for /inside. It is still publicly accessible.
+4. Connect a real contact endpoint, add business contact details, and keep supporting evidence for savings and earnings claims.
+5. Publish permissioned case studies with before/after statements, dates, methodology, and outcomes.
+6. When a domain is selected, update canonical/social/schema/sitemap URLs and internal base paths, then redirect and verify the new property.
+
+Included: distinct industry pages, processing cost guide, answer-focused FAQ, all-50-state coverage page, canonical URLs, structured data, social metadata, XML sitemap and crawl directives. No fabricated local addresses or duplicate state pages. No ranking or AI-citation guarantee.
