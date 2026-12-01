@@ -1,0 +1,9 @@
+1. Extract this ZIP. Do not upload the ZIP itself.
+2. Replace assets/logo.png with your original logo, keeping the filename logo.png.
+3. On GitHub upload the extracted files and folders, with index.html at the repository root.
+4. Commit the upload.
+5. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+
+Configured for the akstelling/Concorde-Payments repository.
+The /inside page is unlisted but not password protected.
+The contact form prepares a message locally; delivery is not yet connected.
